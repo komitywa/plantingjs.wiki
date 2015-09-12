@@ -1,0 +1,1 @@
+Description of manifesto.json structure will occur here.
