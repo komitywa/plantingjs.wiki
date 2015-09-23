@@ -1,7 +1,7 @@
 
 ```JavaScript
 {
-    /* google maps parameteres */
+    /* google maps parameters */
     "heading": Number, // <float>
     "lat": Number, // <float>
     "lng": Number, // <float>
