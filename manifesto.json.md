@@ -1,6 +1,6 @@
 ```JavaScript
 {
-    /* google maps parameteres */
+    /* google maps parameters */
     "lat": Number, // <float>
     "lng": Number, // <float>
     "zoom": Number, // <int>
