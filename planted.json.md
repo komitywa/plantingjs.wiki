@@ -7,10 +7,12 @@
     "lng": Number, // <float>
     "pitch": Number, // <float>
     "zoom": Number, // <int>
+    "manifest": String, // url
 
     /* planted objects */
     "objects": [
     	{
+            "id": Number, // <int>
             "scale": Number, // <float>
             "x": Number, // <float>
             "y": Number, // <float>
