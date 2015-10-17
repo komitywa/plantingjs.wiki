@@ -7,7 +7,7 @@
     "lng": Number, // <float>
     "pitch": Number, // <float>
     "zoom": Number, // <int>
-    "manifest": String, // url
+    "manifesto": String, // url
 
     /* planted objects */
     "objects": [
