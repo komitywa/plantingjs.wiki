@@ -1,4 +1,5 @@
 Attributes of Backbone model that is responsible for state of engine instance:
+* `state -> "CAMPAIGN", "PLANTING", "VIEWER"` - state of instance,
 * `lat -> Number`  - latitude used in Google Maps,
 * `lng -> Number` - longitude used in Google Maps,
 * `zoom -> Number` - zoom used in Google Maps (the same attribute is used in map and StreetView mode),
